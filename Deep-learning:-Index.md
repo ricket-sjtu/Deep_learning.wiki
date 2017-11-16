@@ -8,7 +8,7 @@ In this wiki, we will introduce some of the background knowledge for deep learni
 - Introduction to Neural Network
 - The Neuron: Perceptron
 - Multi-layer perceptrons (MLP)
-- Neural networks (NN)
+- [Neural networks (NN)](https://github.com/ricket-sjtu/Deep_learning/wiki/Deep-learning:-NN)
 - Deep Neural Networks (DNN)
 - Convolutional neural networks (CNN)
 - Recurrent neural networks (RNN)
